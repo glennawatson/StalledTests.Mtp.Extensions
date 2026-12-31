@@ -46,6 +46,15 @@ public class StalledTestOptionsTests
         await Assert.That(result.IsValid).IsEqualTo(valid);
     }
 
+    /// <summary>The option takes exactly one argument.</summary>
+    /// <returns>A task that represents the asynchronous test.</returns>
+    [Test]
+    public async Task RejectsAnyOtherNumberOfArguments()
+    {
+        await Assert.That(StalledTestOptions.TryReadSeconds([], out _)).IsFalse();
+        await Assert.That(StalledTestOptions.TryReadSeconds(["1", "2"], out _)).IsFalse();
+    }
+
     /// <summary>The time comes from the option, and is 60 seconds without a usable value.</summary>
     /// <param name="argument">The argument, or null when the option is not set.</param>
     /// <param name="seconds">The seconds that apply.</param>
