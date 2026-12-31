@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Mtp.Extensions.StalledTests\Mtp.Extensions.StalledTests.csproj" />
+  </ItemGroup>
+
+  <!-- A project reference brings no package files, so the tests register the extension as the package does. -->
+  <Import Project="..\..\Mtp.Extensions.StalledTests\build\Mtp.Extensions.StalledTests.props" />
+</Project>

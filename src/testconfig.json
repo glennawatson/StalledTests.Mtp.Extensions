@@ -1,0 +1,15 @@
+{
+    "codeCoverage": {
+        "Configuration": {
+            "Format": "cobertura",
+            "CodeCoverage": {
+                "SkipAutoProperties": true,
+                "ModulePaths": {
+                    "Include": [
+                        "Mtp\\.Extensions\\.StalledTests\\.dll$"
+                    ]
+                }
+            }
+        }
+    }
+}
