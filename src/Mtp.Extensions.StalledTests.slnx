@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="Mtp.Extensions.StalledTests/Mtp.Extensions.StalledTests.csproj" />
-  <Folder Name="/Tests/">
-    <Project Path="tests/Mtp.Extensions.StalledTests.Tests/Mtp.Extensions.StalledTests.Tests.csproj" />
-  </Folder>
-</Solution>

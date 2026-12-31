@@ -2,13 +2,13 @@
 
 ## Supported versions
 
-Security fixes ship in the latest release of Mtp.Extensions.StalledTests. Include the version or commit you tested.
+Security fixes ship in the latest release of StalledTests.Mtp.Extensions. Include the version or commit you tested.
 
 ## Reporting a vulnerability
 
 Use GitHub's private vulnerability reporting form. Keep security reports and sample files in the private advisory thread.
 
-**[Report a vulnerability](https://github.com/glennawatson/Mtp.Extensions.StalledTests/security/advisories/new)**
+**[Report a vulnerability](https://github.com/glennawatson/StalledTests.Mtp.Extensions/security/advisories/new)**
 
 Describe the steps to reproduce the issue, the environment you tested and the impact. If a small project helps reproduce it, remove credentials and personal data before attaching it.
 

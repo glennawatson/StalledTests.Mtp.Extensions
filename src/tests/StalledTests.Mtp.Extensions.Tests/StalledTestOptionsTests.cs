@@ -4,7 +4,7 @@
 
 using Microsoft.Testing.Platform.Extensions.CommandLine;
 
-namespace Mtp.Extensions.StalledTests.Tests;
+namespace StalledTests.Mtp.Extensions.Tests;
 
 /// <summary>Tests the command line option that sets when a test counts as stalled.</summary>
 public class StalledTestOptionsTests

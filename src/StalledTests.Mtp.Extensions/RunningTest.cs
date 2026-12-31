@@ -2,7 +2,7 @@
 // Glenn Watson and Contributors licenses this file to you under the MIT license.
 // See the LICENSE file in the project root for full license information.
 
-namespace Mtp.Extensions.StalledTests;
+namespace StalledTests.Mtp.Extensions;
 
 /// <summary>A test that has started and not finished.</summary>
 /// <param name="Name">The class and name of the test.</param>

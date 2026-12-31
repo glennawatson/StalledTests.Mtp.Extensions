@@ -9,7 +9,7 @@ using Microsoft.Testing.Platform.CommandLine;
 using Microsoft.Testing.Platform.Extensions.OutputDevice;
 using Microsoft.Testing.Platform.OutputDevice;
 
-namespace Mtp.Extensions.StalledTests.Tests;
+namespace StalledTests.Mtp.Extensions.Tests;
 
 /// <summary>The command line that a reporter reads and the output that it writes.</summary>
 /// <param name="seconds">The value of the option, or null when it is not set.</param>

@@ -8,7 +8,7 @@ using Microsoft.Testing.Platform.CommandLine;
 using Microsoft.Testing.Platform.Extensions;
 using Microsoft.Testing.Platform.Extensions.CommandLine;
 
-namespace Mtp.Extensions.StalledTests;
+namespace StalledTests.Mtp.Extensions;
 
 /// <summary>The command line option that sets when a running test counts as stalled.</summary>
 internal sealed class StalledTestOptions : ICommandLineOptionsProvider

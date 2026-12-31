@@ -6,7 +6,7 @@ using Microsoft.Testing.Platform.Builder;
 using Microsoft.Testing.Platform.Extensions;
 using Microsoft.Testing.Platform.Services;
 
-namespace Mtp.Extensions.StalledTests;
+namespace StalledTests.Mtp.Extensions;
 
 /// <summary>Adds the stalled test reporter to a test application.</summary>
 public static class StalledTestsBuilderHook

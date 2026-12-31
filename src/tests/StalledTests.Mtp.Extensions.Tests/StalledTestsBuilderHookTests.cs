@@ -7,7 +7,7 @@ using Microsoft.Testing.Platform.Builder;
 using Microsoft.Testing.Platform.Capabilities.TestFramework;
 using Microsoft.Testing.Platform.Extensions.TestFramework;
 
-namespace Mtp.Extensions.StalledTests.Tests;
+namespace StalledTests.Mtp.Extensions.Tests;
 
 /// <summary>Tests that the hook adds the extension to a test application.</summary>
 public class StalledTestsBuilderHookTests
