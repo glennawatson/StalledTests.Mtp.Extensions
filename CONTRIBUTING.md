@@ -1,14 +1,14 @@
-# Contributing to Mtp.Extensions.StalledTests
+# Contributing to StalledTests.Mtp.Extensions
 
 ## Where to find things
 
-- [README](https://github.com/glennawatson/Mtp.Extensions.StalledTests#readme): what the extension does and how to set it.
-- [NuGet package](https://www.nuget.org/packages/Mtp.Extensions.StalledTests).
-- [Releases](https://github.com/glennawatson/Mtp.Extensions.StalledTests/releases): version notes for each release.
+- [README](https://github.com/glennawatson/StalledTests.Mtp.Extensions#readme): what the extension does and how to set it.
+- [NuGet package](https://www.nuget.org/packages/StalledTests.Mtp.Extensions).
+- [Releases](https://github.com/glennawatson/StalledTests.Mtp.Extensions/releases): version notes for each release.
 
 ## Report a bug or request a feature
 
-For a bug, include the package version, your operating system, your test framework and the smallest test that shows the problem. Describe what you expected and what happened. For a feature request, describe the task you want to complete and give an example of the result you need. [Open a bug report or feature request](https://github.com/glennawatson/Mtp.Extensions.StalledTests/issues/new/choose).
+For a bug, include the package version, your operating system, your test framework and the smallest test that shows the problem. Describe what you expected and what happened. For a feature request, describe the task you want to complete and give an example of the result you need. [Open a bug report or feature request](https://github.com/glennawatson/StalledTests.Mtp.Extensions/issues/new/choose).
 
 If you suspect a security vulnerability, report it privately. [Security policy](SECURITY.md).
 
@@ -18,11 +18,11 @@ Install the .NET 11 SDK and the .NET 10 runtime to build and test both target fr
 
 ```sh
 cd src
-dotnet build Mtp.Extensions.StalledTests.slnx -c Release
-dotnet test --project tests/Mtp.Extensions.StalledTests.Tests/Mtp.Extensions.StalledTests.Tests.csproj -c Release
+dotnet build StalledTests.Mtp.Extensions.slnx -c Release
+dotnet test --project tests/StalledTests.Mtp.Extensions.Tests/StalledTests.Mtp.Extensions.Tests.csproj -c Release
 ```
 
-Add automated tests for new behaviour. For a bug fix, add or extend a test that reproduces the reported behaviour and passes with the fix. [Tests](src/tests/Mtp.Extensions.StalledTests.Tests).
+Add automated tests for new behaviour. For a bug fix, add or extend a test that reproduces the reported behaviour and passes with the fix. [Tests](src/tests/StalledTests.Mtp.Extensions.Tests).
 
 ## Submit a pull request
 

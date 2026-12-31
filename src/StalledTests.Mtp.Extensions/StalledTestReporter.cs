@@ -13,7 +13,7 @@ using Microsoft.Testing.Platform.Extensions.TestHost;
 using Microsoft.Testing.Platform.OutputDevice;
 using Microsoft.Testing.Platform.Services;
 
-namespace Mtp.Extensions.StalledTests;
+namespace StalledTests.Mtp.Extensions;
 
 /// <summary>Follows the running tests and reports each one that runs for too long.</summary>
 /// <param name="output">Where reports go.</param>

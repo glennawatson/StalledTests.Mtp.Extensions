@@ -11,10 +11,10 @@
     <DebugType>embedded</DebugType>
     <Authors>Glenn Watson and Contributors</Authors>
     <Company>Glenn Watson and Contributors</Company>
-    <Product>Mtp.Extensions.StalledTests</Product>
+    <Product>StalledTests.Mtp.Extensions</Product>
     <Copyright>Copyright (c) Glenn Watson and Contributors</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/glennawatson/Mtp.Extensions.StalledTests</RepositoryUrl>
+    <RepositoryUrl>https://github.com/glennawatson/StalledTests.Mtp.Extensions</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>

@@ -6,7 +6,7 @@ using Microsoft.Extensions.Time.Testing;
 using Microsoft.Testing.Platform.Extensions.Messages;
 using Microsoft.Testing.Platform.TestHost;
 
-namespace Mtp.Extensions.StalledTests.Tests;
+namespace StalledTests.Mtp.Extensions.Tests;
 
 /// <summary>Tests which tests the reporter reports, and when.</summary>
 public class StalledTestReporterTests

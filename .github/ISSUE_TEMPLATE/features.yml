@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest a change to Mtp.Extensions.StalledTests.
+description: Suggest a change to StalledTests.Mtp.Extensions.
 title: "[Feature]: "
 labels: [enhancement]
 body:

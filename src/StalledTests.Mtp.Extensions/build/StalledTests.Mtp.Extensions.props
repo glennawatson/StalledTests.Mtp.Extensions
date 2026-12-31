@@ -2,8 +2,8 @@
   <ItemGroup>
     <!-- Microsoft.Testing.Platform calls this hook when the test application starts. The GUID names the hook: keep it. -->
     <TestingPlatformBuilderHook Include="A1D3B7F4-52C6-4E8B-8F0D-6C3E9A27B51F">
-      <DisplayName>Mtp.Extensions.StalledTests</DisplayName>
-      <TypeFullName>Mtp.Extensions.StalledTests.StalledTestsBuilderHook</TypeFullName>
+      <DisplayName>StalledTests.Mtp.Extensions</DisplayName>
+      <TypeFullName>StalledTests.Mtp.Extensions.StalledTestsBuilderHook</TypeFullName>
     </TestingPlatformBuilderHook>
   </ItemGroup>
 </Project>

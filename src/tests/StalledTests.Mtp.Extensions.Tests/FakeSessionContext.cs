@@ -5,7 +5,7 @@
 using Microsoft.Testing.Platform.Services;
 using Microsoft.Testing.Platform.TestHost;
 
-namespace Mtp.Extensions.StalledTests.Tests;
+namespace StalledTests.Mtp.Extensions.Tests;
 
 /// <summary>A test session with its own identifier.</summary>
 /// <param name="CancellationToken">Ends the session.</param>

@@ -24,10 +24,10 @@ jobs:
       SNYK_ORG_ID: ${{ secrets.SNYK_ORG_ID }}
     with:
       srcFolder: 'src'
-      solutionFile: Mtp.Extensions.StalledTests.slnx
+      solutionFile: StalledTests.Mtp.Extensions.slnx
       testTimeout: '10m'
       uploadCodecov: false
-      # Tests do not ship. The library's folder name ends in "Tests", so only the tests folder is left out of coverage.
+      # Tests do not ship, so only the library counts towards coverage.
       sonarCoverageExclusions: '**/tests/**'
       minverMinimumMajorMinor: '0.1'
       minverTagPrefix: ''

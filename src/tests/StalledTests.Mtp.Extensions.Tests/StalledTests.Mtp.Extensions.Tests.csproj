@@ -4,9 +4,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Mtp.Extensions.StalledTests\Mtp.Extensions.StalledTests.csproj" />
+    <ProjectReference Include="..\..\StalledTests.Mtp.Extensions\StalledTests.Mtp.Extensions.csproj" />
   </ItemGroup>
 
   <!-- A project reference brings no package files, so the tests register the extension as the package does. -->
-  <Import Project="..\..\Mtp.Extensions.StalledTests\build\Mtp.Extensions.StalledTests.props" />
+  <Import Project="..\..\StalledTests.Mtp.Extensions\build\StalledTests.Mtp.Extensions.props" />
 </Project>

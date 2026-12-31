@@ -6,7 +6,7 @@
                 "SkipAutoProperties": true,
                 "ModulePaths": {
                     "Include": [
-                        "Mtp\\.Extensions\\.StalledTests\\.dll$"
+                        "StalledTests\\.Mtp\\.Extensions\\.dll$"
                     ]
                 }
             }

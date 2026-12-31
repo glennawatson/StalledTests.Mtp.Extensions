@@ -1,4 +1,4 @@
-# Mtp.Extensions.StalledTests
+# StalledTests.Mtp.Extensions
 
 A Microsoft.Testing.Platform extension that reports each test that runs for too long, while the run is still going. A hung test run then tells you which test is stuck and where it is. It writes text only. It never takes a memory dump, and it does not stop or fail a test.
 
@@ -7,7 +7,7 @@ A Microsoft.Testing.Platform extension that reports each test that runs for too 
 Add the package to your test project:
 
 ```sh
-dotnet add package Mtp.Extensions.StalledTests
+dotnet add package StalledTests.Mtp.Extensions
 ```
 
 That is all. The package registers itself, so you do not write any code. The test project must run on Microsoft.Testing.Platform.
@@ -94,14 +94,14 @@ Use the .NET 11 SDK, with the .NET 10 runtime for the `net10.0` tests.
 
 ```sh
 cd src
-dotnet build Mtp.Extensions.StalledTests.slnx -c Release
-dotnet test --solution Mtp.Extensions.StalledTests.slnx -c Release
+dotnet build StalledTests.Mtp.Extensions.slnx -c Release
+dotnet test --solution StalledTests.Mtp.Extensions.slnx -c Release
 ```
 
 To report a bug, request a feature or submit a pull request, see the [contributor guide](CONTRIBUTING.md).
 
 ## Licence
 
-Mtp.Extensions.StalledTests is [MIT licensed](https://github.com/glennawatson/Mtp.Extensions.StalledTests/blob/main/LICENSE).
+StalledTests.Mtp.Extensions is [MIT licensed](https://github.com/glennawatson/StalledTests.Mtp.Extensions/blob/main/LICENSE).
 
-See [GitHub releases](https://github.com/glennawatson/Mtp.Extensions.StalledTests/releases) for version notes, source commits and NuGet downloads.
+See [GitHub releases](https://github.com/glennawatson/StalledTests.Mtp.Extensions/releases) for version notes, source commits and NuGet downloads.

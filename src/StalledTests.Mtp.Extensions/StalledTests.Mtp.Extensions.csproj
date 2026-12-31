@@ -10,10 +10,10 @@
   <!-- NuGet package. Authors, licence and repository come from Directory.Build.props; MinVer sets the version. -->
   <PropertyGroup>
     <IsPackable>true</IsPackable>
-    <PackageId>Mtp.Extensions.StalledTests</PackageId>
-    <Title>Mtp.Extensions.StalledTests</Title>
+    <PackageId>StalledTests.Mtp.Extensions</PackageId>
+    <Title>StalledTests.Mtp.Extensions</Title>
     <PackageTags>testing;microsoft-testing-platform;mtp;tunit;mstest;hang;stalled-tests;aot</PackageTags>
-    <PackageProjectUrl>https://github.com/glennawatson/Mtp.Extensions.StalledTests</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/glennawatson/StalledTests.Mtp.Extensions</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <EmbedUntrackedSources>true</EmbedUntrackedSources>
@@ -25,8 +25,8 @@
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)../../README.md" Pack="true" PackagePath="README.md" Visible="false" />
     <!-- These register the extension in a test project that references the package. -->
-    <None Include="build\Mtp.Extensions.StalledTests.props" Pack="true" PackagePath="build\" />
-    <None Include="buildTransitive\Mtp.Extensions.StalledTests.props" Pack="true" PackagePath="buildTransitive\" />
+    <None Include="build\StalledTests.Mtp.Extensions.props" Pack="true" PackagePath="build\" />
+    <None Include="buildTransitive\StalledTests.Mtp.Extensions.props" Pack="true" PackagePath="buildTransitive\" />
   </ItemGroup>
 
   <ItemGroup>
@@ -34,6 +34,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <InternalsVisibleTo Include="Mtp.Extensions.StalledTests.Tests" />
+    <InternalsVisibleTo Include="StalledTests.Mtp.Extensions.Tests" />
   </ItemGroup>
 </Project>

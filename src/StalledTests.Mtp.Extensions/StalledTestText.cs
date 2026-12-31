@@ -4,7 +4,7 @@
 
 using System.Globalization;
 
-namespace Mtp.Extensions.StalledTests;
+namespace StalledTests.Mtp.Extensions;
 
 /// <summary>Writes the report of a stalled test.</summary>
 internal static class StalledTestText
