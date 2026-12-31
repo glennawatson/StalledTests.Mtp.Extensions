@@ -27,8 +27,8 @@ jobs:
       solutionFile: Mtp.Extensions.StalledTests.slnx
       testTimeout: '10m'
       uploadCodecov: false
-      # Tests do not ship, so only the library counts towards coverage.
-      sonarCoverageExclusions: '**/*Tests/**,**/*Tests.cs,**/tests/**'
+      # Tests do not ship. The library's folder name ends in "Tests", so only the tests folder is left out of coverage.
+      sonarCoverageExclusions: '**/tests/**'
       minverMinimumMajorMinor: '0.1'
       minverTagPrefix: ''
       minverAutoIncrement: patch
